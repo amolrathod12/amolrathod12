@@ -25,7 +25,7 @@ I strive to combine medical knowledge with technological innovation to create re
 ---
 
 ### 🌐 Connect with Me  
-- 📧 **Email:** [amolrathod@example.com](mailto:amolrathod@example.com)  
+- 📧 **Email:** [amolrathod@example.com](mailto:amol2127rathod@gmail.com)  
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/amol-rathod-933380264?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
 - 🧠 **Organization:** [BeatsVibe Technologies](https://github.com/BeatsVibe-Technologies)
 
